@@ -1,0 +1,280 @@
+{
+  "badges": [
+    {
+      "label": "4K",
+      "regex": "(?i)\\b(4k|uhd|2160p)\\b",
+      "backgroundColor": "#EEEDFE",
+      "textColor": "#3C3489"
+    },
+    {
+      "label": "1080p",
+      "regex": "(?i)\\b(1080[pi]|fullhd|full.hd)\\b",
+      "backgroundColor": "#CECBF6",
+      "textColor": "#26215C"
+    },
+    {
+      "label": "720p",
+      "regex": "(?i)\\b720[pi]\\b",
+      "backgroundColor": "#CECBF6",
+      "textColor": "#26215C"
+    },
+    {
+      "label": "480p",
+      "regex": "(?i)\\b480[pi]\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "360p",
+      "regex": "(?i)\\b360[pi]\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "IMAX",
+      "regex": "(?i)\\b(imax|imax.enhanced)\\b",
+      "backgroundColor": "#AFA9EC",
+      "textColor": "#26215C"
+    },
+    {
+      "label": "HEVC",
+      "regex": "(?i)\\b(hevc|h\\.?265)\\b",
+      "backgroundColor": "#E1F5EE",
+      "textColor": "#085041"
+    },
+    {
+      "label": "x265",
+      "regex": "(?i)\\bx265\\b",
+      "backgroundColor": "#E1F5EE",
+      "textColor": "#085041"
+    },
+    {
+      "label": "AVC",
+      "regex": "(?i)\\b(avc|h\\.?264)\\b",
+      "backgroundColor": "#9FE1CB",
+      "textColor": "#04342C"
+    },
+    {
+      "label": "x264",
+      "regex": "(?i)\\bx264\\b",
+      "backgroundColor": "#9FE1CB",
+      "textColor": "#04342C"
+    },
+    {
+      "label": "AV1",
+      "regex": "(?i)\\bav1\\b",
+      "backgroundColor": "#5DCAA5",
+      "textColor": "#04342C"
+    },
+    {
+      "label": "VP9",
+      "regex": "(?i)\\bvp9\\b",
+      "backgroundColor": "#5DCAA5",
+      "textColor": "#04342C"
+    },
+    {
+      "label": "XVID",
+      "regex": "(?i)\\b(xvid|divx)\\b",
+      "backgroundColor": "#C0DD97",
+      "textColor": "#27500A"
+    },
+    {
+      "label": "10BIT",
+      "regex": "(?i)\\b(10.?bit|10b|hi10|hi10p|10bit)\\b",
+      "backgroundColor": "#FBEAF0",
+      "textColor": "#72243E"
+    },
+    {
+      "label": "8BIT",
+      "regex": "(?i)\\b(8.?bit|8b|8bit)\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "Dolby Vision",
+      "regex": "(?i)\\b(dv|dovi|dolby.?vision)\\b",
+      "backgroundColor": "#FAEEDA",
+      "textColor": "#633806"
+    },
+    {
+      "label": "HDR10+",
+      "regex": "(?i)\\bhdr10\\+\\b",
+      "backgroundColor": "#FAEEDA",
+      "textColor": "#633806"
+    },
+    {
+      "label": "HDR10",
+      "regex": "(?i)\\bhdr10\\b",
+      "backgroundColor": "#FAC775",
+      "textColor": "#412402"
+    },
+    {
+      "label": "HLG",
+      "regex": "(?i)\\bhlg\\b",
+      "backgroundColor": "#FAC775",
+      "textColor": "#412402"
+    },
+    {
+      "label": "HDR",
+      "regex": "(?i)\\bhdr\\b",
+      "backgroundColor": "#EF9F27",
+      "textColor": "#412402"
+    },
+    {
+      "label": "SDR",
+      "regex": "(?i)\\bsdr\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "Atmos",
+      "regex": "(?i)\\b(atmos|dolby.?atmos)\\b",
+      "backgroundColor": "#E6F1FB",
+      "textColor": "#0C447C"
+    },
+    {
+      "label": "TrueHD",
+      "regex": "(?i)\\btruehd\\b",
+      "backgroundColor": "#E6F1FB",
+      "textColor": "#0C447C"
+    },
+    {
+      "label": "DTS:X",
+      "regex": "(?i)\\bdts[:\\-]?x\\b",
+      "backgroundColor": "#B5D4F4",
+      "textColor": "#042C53"
+    },
+    {
+      "label": "DTS-HD",
+      "regex": "(?i)\\bdts[\\-\\. ]?hd\\b",
+      "backgroundColor": "#B5D4F4",
+      "textColor": "#042C53"
+    },
+    {
+      "label": "DTS",
+      "regex": "(?i)\\bdts\\b",
+      "backgroundColor": "#85B7EB",
+      "textColor": "#042C53"
+    },
+    {
+      "label": "DD+",
+      "regex": "(?i)\\b(eac3|e[\\-\\.]ac3|dd\\+|ddplus)\\b",
+      "backgroundColor": "#E6F1FB",
+      "textColor": "#0C447C"
+    },
+    {
+      "label": "DD",
+      "regex": "(?i)\\b(ac3|dolby.?digital(?!\\+)|\\bdd\\b)\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "AAC",
+      "regex": "(?i)\\baac\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "7.1",
+      "regex": "(?i)\\b7[\\. ]1\\b",
+      "backgroundColor": "#FBEAF0",
+      "textColor": "#72243E"
+    },
+    {
+      "label": "5.1",
+      "regex": "(?i)\\b5[\\. ]1\\b",
+      "backgroundColor": "#FBEAF0",
+      "textColor": "#72243E"
+    },
+    {
+      "label": "2.1",
+      "regex": "(?i)\\b2[\\. ]1\\b",
+      "backgroundColor": "#F4C0D1",
+      "textColor": "#4B1528"
+    },
+    {
+      "label": "2.0",
+      "regex": "(?i)\\b2[\\. ]0\\b",
+      "backgroundColor": "#F4C0D1",
+      "textColor": "#4B1528"
+    },
+    {
+      "label": "Stereo",
+      "regex": "(?i)\\b(stereo|2ch)\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "Mono",
+      "regex": "(?i)\\b(mono|1ch)\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "BluRay",
+      "regex": "(?i)\\b(blu[\\-\\. ]?ray|bdrip|bdremux)\\b",
+      "backgroundColor": "#FAECE7",
+      "textColor": "#712B13"
+    },
+    {
+      "label": "Remux",
+      "regex": "(?i)\\bremux\\b",
+      "backgroundColor": "#FAECE7",
+      "textColor": "#712B13"
+    },
+    {
+      "label": "WEB-DL",
+      "regex": "(?i)\\bweb[\\-\\. ]?dl\\b",
+      "backgroundColor": "#F5C4B3",
+      "textColor": "#4A1B0C"
+    },
+    {
+      "label": "WEBRip",
+      "regex": "(?i)\\bweb[\\-\\. ]?rip\\b",
+      "backgroundColor": "#F5C4B3",
+      "textColor": "#4A1B0C"
+    },
+    {
+      "label": "HDTV",
+      "regex": "(?i)\\bhdtv\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "CAM",
+      "regex": "(?i)\\b(cam|camrip|hdcam|hcam|telesync|\\bts\\b|tscam)\\b",
+      "backgroundColor": "#F7C1C1",
+      "textColor": "#501313"
+    },
+    {
+      "label": "PL",
+      "regex": "(?i)(\\[PL\\]|\\bPOL\\b|\\bPolish\\b|\\bPL\\b(?![\\w]))",
+      "backgroundColor": "#EAF3DE",
+      "textColor": "#27500A"
+    },
+    {
+      "label": "Lektor",
+      "regex": "(?i)\\b(lektor|lekt\\.?|pl[\\-\\. ]?dub|dubbing[\\-\\. ]?pl)\\b",
+      "backgroundColor": "#EAF3DE",
+      "textColor": "#27500A"
+    },
+    {
+      "label": "Napisy PL",
+      "regex": "(?i)\\b(napisy[\\-\\. ]?pl|pl[\\-\\. ]?sub|pl[\\-\\. ]?subs|polskie[\\-\\. ]?napisy)\\b",
+      "backgroundColor": "#EAF3DE",
+      "textColor": "#27500A"
+    },
+    {
+      "label": "EN",
+      "regex": "(?i)(\\[EN\\]|\\bENG\\b|\\bEnglish\\b)",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    },
+    {
+      "label": "Multi",
+      "regex": "(?i)\\b(multi|multilang|multi[\\-\\. ]?audio|\\bml\\b)\\b",
+      "backgroundColor": "#D3D1C7",
+      "textColor": "#2C2C2A"
+    }
+  ]
+}
